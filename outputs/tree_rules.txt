@@ -1,0 +1,34 @@
+|--- cat__company_BANK OF AMERICA, NATIONAL ASSOCIATION <= 0.50
+|   |--- cat__company_CITIBANK, N.A. <= 0.50
+|   |   |--- cat__company_HUNTINGTON NATIONAL BANK, THE <= 0.50
+|   |   |   |--- cat__company_CAPITAL ONE FINANCIAL CORPORATION <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- cat__company_CAPITAL ONE FINANCIAL CORPORATION >  0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- cat__company_HUNTINGTON NATIONAL BANK, THE >  0.50
+|   |   |   |--- cat__issue_Managing an account <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- cat__issue_Managing an account >  0.50
+|   |   |   |   |--- class: 0
+|   |--- cat__company_CITIBANK, N.A. >  0.50
+|   |   |--- cat__issue_Opening an account <= 0.50
+|   |   |   |--- cat__sub-product_Savings account <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- cat__sub-product_Savings account >  0.50
+|   |   |   |   |--- class: 1
+|   |   |--- cat__issue_Opening an account >  0.50
+|   |   |   |--- class: 0
+|--- cat__company_BANK OF AMERICA, NATIONAL ASSOCIATION >  0.50
+|   |--- cat__sub-product_Other banking product or service <= 0.50
+|   |   |--- cat__issue_Opening an account <= 0.50
+|   |   |   |--- cat__sub-issue_Problem using a debit or ATM card <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- cat__sub-issue_Problem using a debit or ATM card >  0.50
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |--- cat__issue_Opening an account >  0.50
+|   |   |   |--- cat__sub-issue_Unable to open an account <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- cat__sub-issue_Unable to open an account >  0.50
+|   |   |   |   |--- class: 0
+|   |--- cat__sub-product_Other banking product or service >  0.50
+|   |   |--- class: 0
